@@ -1,4 +1,4 @@
-# OBS component used by LiveHime macOS v0.3.2
+# OBS component used by LiveHime macOS v0.3.3
 
 Since v0.2.0 the app itself is a modified OBS Studio build (not a nested
 OBS.app as in v0.1.x).
@@ -10,12 +10,12 @@ OBS.app as in v0.1.x).
 - License: GNU GPL v2 or any later version (see `COPYING`)
 - Build: `BUNDLE_ID=local.livehime.macos build-aux/livehime/build-macos.sh`
   (Xcode generator, RelWithDebInfo, arm64, `ENABLE_BROWSER=OFF`,
-  `OBS_VERSION_OVERRIDE=32.2.2`, `LIVEHIME_APP_VERSION=0.3.2`,
+  `OBS_VERSION_OVERRIDE=32.2.2`, `LIVEHIME_APP_VERSION=0.3.3`,
   `OBS_USER_CONFIG_SUBDIR=LiveHime`); the Intel app adds `ARCH=x86_64`
   (cross-built on Apple silicon from the universal obs-deps)
-- Bundled files: [`DEPENDENCY-INVENTORY-v0.3.2.txt`](DEPENDENCY-INVENTORY-v0.3.2.txt) (arm64),
-  [`DEPENDENCY-INVENTORY-v0.3.2-x86_64.txt`](DEPENDENCY-INVENTORY-v0.3.2-x86_64.txt) (Intel)
-- Both apps were built from the series through patch 0067 (0060 and 0061
+- Bundled files: [`DEPENDENCY-INVENTORY-v0.3.3.txt`](DEPENDENCY-INVENTORY-v0.3.3.txt) (arm64),
+  [`DEPENDENCY-INVENTORY-v0.3.3-x86_64.txt`](DEPENDENCY-INVENTORY-v0.3.3-x86_64.txt) (Intel)
+- Both apps were built from the series through patch 0068 (0060 and 0061
   change only tests).
 - Qt: obs-deps `2026-10-23` (Qt 6.11.1 with obs-deps' macOS patches, including
   QTBUG-147602) since v0.3.2 (patch 0066); the macOS platform plugin is rebuilt
